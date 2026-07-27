@@ -9,6 +9,9 @@
   <a href="https://linkedin.com/in/sbzsilva">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sbzsilva&color=blue" alt="Profile Views" />
+</p>
 </p>
 
 ---
